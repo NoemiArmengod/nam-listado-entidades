@@ -1,0 +1,48 @@
+/* PLUGIN ENTITATS */
+
+.entitat {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: flex-start;
+    background-color: #eee;
+    margin-bottom: 10px;
+    min-height: 140px;
+    padding: 20px;
+    border-left: 7px solid var(--e-global-color-secondary);
+    flex-direction: column-reverse;
+}
+
+.entitat h3 {
+    margin: 0 0 5px;
+    line-height: 1.4;
+}
+
+.entitat .entitat-image {
+    width: 200px;
+}
+
+.entitat-content {
+    width: 550px;
+    max-width: 100%;
+}
+
+.entitats-pagination {
+    text-align: center;
+    padding-top: 15px;
+}
+
+.entitats-pagination a {
+    font-size: 20px;
+}
+
+@media (min-width: 480px) {
+    .entitat {
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .entitat .entitat-image {
+        width: 200px;
+    }
+}
